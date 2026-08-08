@@ -47,6 +47,7 @@ def load_theme_colors():
         "toolbarButtonIcon": rgb_to_hex(c["toolbar_button_icon"]),
         "omniboxText": rgb_to_hex(c["omnibox_text"]),
         "omniboxBackground": rgb_to_hex(c["omnibox_background"]),
+        "tabBackgroundColor": rgb_to_hex(c.get("tab_background_color", c["ntp_background"])),
     }
 
 
@@ -98,7 +99,7 @@ html, body {{
   border-bottom: none;
 }}
 .tab.active {{
-  background: {c["ntpBackground"]};
+  background: {c["tabBackgroundColor"]};
   color: {c["tabText"]};
   z-index: 1;
 }}
@@ -193,9 +194,9 @@ html, body {{
 .top-links {{
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 28px;
   margin-left: 14px;
-  font-size: 13px;
+  font-size: 12px;
   color: {c["tabBackgroundText"]};
 }}
 .menu-grid {{
