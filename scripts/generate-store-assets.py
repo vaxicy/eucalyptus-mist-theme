@@ -94,16 +94,16 @@ def make_promo_small():
     d = ImageDraw.Draw(img, "RGBA")
     d.rectangle([0, 0, W, int(8)], fill=DEEP)
     tf = font(34, bold=True)
-    draw_left(d, 32, 96, "Eucalyptus", tf, MIST_LT)
-    draw_left(d, 32, 132, "Mist", tf, MIST_LT)
+    draw_left(d, 32, 96, "Eucalyptus", tf, WHITE)
+    draw_left(d, 32, 132, "Mist", tf, WHITE)
     sf = font(17)
-    draw_left(d, 32, 176, "A calm, natural Chrome theme", sf, MIST)
+    draw_left(d, 32, 176, "A calm, natural Chrome theme", sf, TEXT)
     cw = 150
     ch = 40
     cx, cy = 32, H - 70
-    d.rounded_rectangle([cx, cy, cx + cw, cy + ch], radius=20, fill=PASTEL)
+    d.rounded_rectangle([cx, cy, cx + cw, cy + ch], radius=20, fill=WHITE)
     cf = font(16, bold=True)
-    draw_center(d, cx + cw / 2, cy + ch / 2, "Add to Chrome", cf, DEEP)
+    draw_center(d, cx + cw / 2, cy + ch / 2, "Add to Chrome", cf, TEXT)
     return img
 
 
@@ -113,16 +113,16 @@ def make_promo_big():
     d = ImageDraw.Draw(img, "RGBA")
     d.rectangle([0, 0, W, int(10)], fill=DEEP)
     tf = font(66, bold=True)
-    draw_left(d, 70, 200, "Eucalyptus Mist Theme", tf, MIST_LT)
+    draw_left(d, 70, 200, "Eucalyptus Mist Theme", tf, WHITE)
     sf = font(30)
     sub_y = 280
-    draw_left(d, 70, sub_y, "A peaceful, distraction-free workspace inside your browser.", sf, MIST)
+    draw_left(d, 70, sub_y, "A peaceful, distraction-free workspace inside your browser.", sf, TEXT)
     cw = 260
     ch = 64
     cx, cy = 70, H - 130
-    d.rounded_rectangle([cx, cy, cx + cw, cy + ch], radius=32, fill=PASTEL)
+    d.rounded_rectangle([cx, cy, cx + cw, cy + ch], radius=32, fill=WHITE)
     cf = font(26, bold=True)
-    draw_center(d, cx + cw / 2, cy + ch / 2, "Add to Chrome", cf, DEEP)
+    draw_center(d, cx + cw / 2, cy + ch / 2, "Add to Chrome", cf, TEXT)
     return img
 
 

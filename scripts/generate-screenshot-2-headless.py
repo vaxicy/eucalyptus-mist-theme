@@ -86,8 +86,10 @@ html, body {{
 .site-icon {{ width: 16px; height: 16px; border-radius: 50%; background: {c["ntpBackground"]}; }}
 .omnibox-text {{ flex: 1; font-size: 14px; color: {c["tabBackgroundText"]}; min-width: 0; overflow: hidden; text-overflow: clip; white-space: nowrap; }}
 .ai-badge {{ font-size: 11px; color: {c["ntpLink"]}; background: rgba(230,242,221,0.7); padding: 2px 8px; border-radius: 10px; flex-shrink: 0; }}
-.toolbar-icons {{ display: flex; align-items: center; gap: 12px; margin-left: 14px; flex-shrink: 0; }}
-.toolbar-icon {{ width: 14px; height: 14px; border-radius: 50%; background: {c["ntpBackground"]}; }}
+.top-links {{ display: flex; align-items: center; gap: 28px; margin-left: 14px; font-size: 12px; color: {c["tabBackgroundText"]}; }}
+.menu-grid {{ width: 16px; height: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }}
+.menu-grid span {{ background: {c["tabBackgroundText"]}; border-radius: 1px; }}
+.avatar {{ width: 22px; height: 22px; border-radius: 50%; background: {c["ntpLink"]}; }}
 .bookmark-bar {{ height: 32px; background: {c["toolbar"]}; display: flex; align-items: center; padding: 0 14px; gap: 28px; font-size: 12px; color: {c["bookmarkText"]}; }}
 .main {{ position: relative; height: calc(800px - 4px - 48px - 44px - 32px); display: flex; flex-direction: column; align-items: center; padding-top: 64px; }}
 .greeting {{ font-size: 26px; font-weight: 600; color: {c["ntpText"]}; margin-bottom: 6px; }}
@@ -135,20 +137,15 @@ html, body {{
       <div class="omnibox-text">Search Google or type a URL</div>
       <div class="ai-badge">AI Mode</div>
     </div>
-    <div class="toolbar-icons">
-      <div class="toolbar-icon"></div>
-      <div class="toolbar-icon"></div>
-      <div class="toolbar-icon"></div>
+    <div class="top-links">
+      <span>Gmail</span>
+      <span>Images</span>
+      <div class="menu-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="avatar"></div>
     </div>
   </div>
   <div class="bookmark-bar">
     <span>Apps</span><span>AI</span><span>UI</span><span>Tools</span><span>Models</span><span>Nav</span><span>G</span><span>Dev</span><span>Temp</span><span>API</span>
-  </div>
-  <div class="top-links">
-    <span>Gmail</span>
-    <span>Images</span>
-    <div class="menu-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-    <div class="avatar"></div>
   </div>
   <div class="main">
     <div class="greeting">Good morning</div>
