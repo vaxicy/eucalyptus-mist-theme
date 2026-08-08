@@ -53,6 +53,7 @@ MIST_LT   = MC["ntp_background"]    # card bg / light text on dark
 LINE      = tuple(min(255, v + 18) for v in MC["frame"]) # subtle border lighter than frame
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "store-assets")
+ICON_PATH = os.path.join(OUT, "icon.png")
 
 # ---------- Fonts ----------
 def font(size, bold=False):
@@ -93,6 +94,11 @@ def make_promo_small():
     img = Image.new("RGBA", (W, H), DEEP)
     d = ImageDraw.Draw(img, "RGBA")
     d.rectangle([0, 0, W, int(8)], fill=DEEP)
+    # Logo top-right
+    if os.path.exists(ICON_PATH):
+        logo = Image.open(ICON_PATH).convert("RGBA")
+        logo = logo.resize((56, 56), Image.LANCZOS)
+        img.paste(logo, (W - 56 - 24, 24), logo)
     tf = font(34, bold=True)
     draw_left(d, 32, 96, "Eucalyptus", tf, WHITE)
     draw_left(d, 32, 132, "Mist", tf, WHITE)
@@ -112,6 +118,11 @@ def make_promo_big():
     img = Image.new("RGBA", (W, H), DEEP)
     d = ImageDraw.Draw(img, "RGBA")
     d.rectangle([0, 0, W, int(10)], fill=DEEP)
+    # Logo top-right
+    if os.path.exists(ICON_PATH):
+        logo = Image.open(ICON_PATH).convert("RGBA")
+        logo = logo.resize((100, 100), Image.LANCZOS)
+        img.paste(logo, (W - 100 - 60, 50), logo)
     tf = font(66, bold=True)
     draw_left(d, 70, 200, "Eucalyptus Mist Theme", tf, WHITE)
     sf = font(30)
@@ -132,17 +143,10 @@ def run_headless_screenshot():
     subprocess.check_call([sys.executable, script])
 
 
-def run_headless_screenshot_2():
-    script = os.path.join(os.path.dirname(__file__), "generate-screenshot-2-headless.py")
-    print("running headless screenshot #2 script:", script)
-    subprocess.check_call([sys.executable, script])
-
-
 def main():
     os.makedirs(os.path.join(OUT, "screenshots", "en"), exist_ok=True)
     os.makedirs(os.path.join(OUT, "promo"), exist_ok=True)
     run_headless_screenshot()
-    run_headless_screenshot_2()
     imgs = {
         os.path.join(OUT, "promo", "440x280.png"): make_promo_small(),
         os.path.join(OUT, "promo", "1400x560.png"): make_promo_big(),
