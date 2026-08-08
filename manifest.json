@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Eucalyptus Mist Theme",
+  "description": "A calm minimalist Chrome theme inspired by a eucalyptus forest in soft morning mist. Peaceful sage greens, a clean matte finish, and a distraction-free premium aesthetic.",
+  "theme": {
+    "colors": {
+      "frame": [101, 146, 135],
+      "frame_inactive": [90, 134, 122],
+      "toolbar": [101, 146, 135],
+      "tab_text": [47, 65, 56],
+      "tab_background_text": [214, 236, 224],
+      "bookmark_text": [214, 236, 224],
+      "ntp_background": [230, 242, 221],
+      "ntp_text": [63, 82, 73],
+      "ntp_link": [104, 150, 135],
+      "ntp_header": [63, 82, 73],
+      "button_background": [101, 146, 135],
+      "toolbar_button_icon": [225, 240, 233],
+      "omnibox_text": [63, 82, 73],
+      "omnibox_background": [240, 248, 234]
+    },
+    "tints": {
+      "buttons": [0.62, 0.20, 0.55],
+      "frame_inactive": [0.60, 0.10, 0.80]
+    },
+    "properties": {
+      "ntp_background_alignment": "bottom",
+      "ntp_background_repeat": "no-repeat",
+      "ntp_logo_alternate": 1
+    }
+  }
+}
