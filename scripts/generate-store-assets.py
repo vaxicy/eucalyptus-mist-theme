@@ -100,8 +100,8 @@ def make_promo_small():
         logo = logo.resize((56, 56), Image.LANCZOS)
         img.paste(logo, (W - 56 - 24, 24), logo)
     tf = font(34, bold=True)
-    draw_left(d, 32, 96, "Eucalyptus", tf, WHITE)
-    draw_left(d, 32, 132, "Mist", tf, WHITE)
+    draw_left(d, 32, 96, "Eucalyptus", tf, TEXT)
+    draw_left(d, 32, 132, "Mist", tf, TEXT)
     sf = font(17)
     draw_left(d, 32, 176, "A calm, natural Chrome theme", sf, TEXT)
     cw = 150
@@ -124,7 +124,7 @@ def make_promo_big():
         logo = logo.resize((100, 100), Image.LANCZOS)
         img.paste(logo, (W - 100 - 60, 50), logo)
     tf = font(66, bold=True)
-    draw_left(d, 70, 200, "Eucalyptus Mist Theme", tf, WHITE)
+    draw_left(d, 70, 200, "Eucalyptus Mist Theme", tf, TEXT)
     sf = font(30)
     sub_y = 280
     draw_left(d, 70, sub_y, "A peaceful, distraction-free workspace inside your browser.", sf, TEXT)
