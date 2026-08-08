@@ -1,6 +1,20 @@
 """Generate Eucalyptus Mist Theme icon: a minimalist eucalyptus sprig on a deep
 eucalyptus green background. Code-drawn, no text, rounded square, flat design.
-Output: store-assets/icon.png (128x128)."""
+Output: store-assets/icon.png (128x128).
+
+!!! DISABLED: AI-generated icon is in use. Do NOT run this script or it will
+overwrite the AI-generated transparent eucalyptus leaf logo !!!
+To re-enable: remove this check or delete store-assets/icon.png first.
+"""
+
+import os
+
+ICON_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "store-assets", "icon.png")
+
+if os.path.exists(ICON_PATH):
+    print(f"SKIPPING: AI-generated icon already exists at {ICON_PATH}")
+    print("To regenerate PIL icon, delete the existing icon.png first.")
+    raise SystemExit(0)
 
 from PIL import Image, ImageDraw
 

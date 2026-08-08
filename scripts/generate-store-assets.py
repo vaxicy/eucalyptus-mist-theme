@@ -7,23 +7,50 @@ Generate Chrome Web Store assets for "Eucalyptus Mist Theme".
 
 Both screenshots are generated with a headless browser (Playwright) for realism.
 Promo tiles are code-drawn with PIL (flat color, no decorative sprig).
+
+COLORS ARE READ FROM manifest.json — do NOT hardcode palette values!
 """
 
-from PIL import Image, ImageDraw, ImageFont
+import json
 import os
 import subprocess
 import sys
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFont
 
-# ---------- Palette (from design brief) ----------
-DEEP      = (101, 146, 135)   # #659287 deep eucalyptus (toolbar / frame)
-SOFT      = (136, 189, 164)   # #88BDA4 soft eucalyptus (active tab)
-PASTEL    = (177, 211, 185)   # #B1D3B9 muted pastel green (accent)
-MIST      = (230, 242, 221)   # #E6F2DD light mist background
-TEXT      = (63, 82, 73)      # #3F5249 dark muted green-gray (readable text)
-TEXT_SOFT = (170, 196, 181)   # lighter eucalyptus text (on dark toolbar)
+# ---------- Read colors from manifest.json ----------
+ROOT = Path(__file__).resolve().parent.parent
+MANIFEST = ROOT / "manifest.json"
+
+def load_manifest_colors():
+    """Read theme colors from manifest.json and return a dict of (R,G,B) tuples."""
+    data = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    c = data["theme"]["colors"]
+    def rgb(key):
+        return tuple(c[key])
+    return {
+        "frame": rgb("frame"),
+        "toolbar": rgb("toolbar"),
+        "ntp_background": rgb("ntp_background"),
+        "ntp_text": rgb("ntp_text"),
+        "ntp_link": rgb("ntp_link"),
+        "ntp_header": rgb("ntp_header"),
+        "tab_text": rgb("tab_text"),
+        "omnibox_background": rgb("omnibox_background"),
+        "button_background": rgb("button_background"),
+    }
+
+MC = load_manifest_colors()
+
+# ---------- Derived palette (from manifest) ----------
+DEEP      = MC["frame"]            # toolbar / frame color (e.g. [213,225,219] -> #D5E1DB)
+SOFT      = MC["ntp_link"]         # link/accent green
+PASTEL    = MC["ntp_background"]    # light background tinted
+MIST      = MC["omnibox_background"] # very light mist
+TEXT      = MC["ntp_text"]         # readable text
 WHITE     = (255, 255, 255)
-MIST_LT   = (240, 248, 234)   # #F0F8EA omnibox bg / card bg
-LINE      = (201, 224, 210)   # #C9E0D2 subtle border
+MIST_LT   = MC["ntp_background"]    # card bg / light text on dark
+LINE      = tuple(min(255, v + 18) for v in MC["frame"]) # subtle border lighter than frame
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "store-assets")
 

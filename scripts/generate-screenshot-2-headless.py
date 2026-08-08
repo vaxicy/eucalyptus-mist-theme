@@ -82,17 +82,17 @@ html, body {{
 .toolbar {{ height: 44px; background: {c["toolbar"]}; display: flex; align-items: center; padding: 0 14px; }}
 .nav-btns {{ display: flex; align-items: center; gap: 22px; margin-right: 18px; }}
 .nav-btn {{ width: 16px; height: 16px; color: {c["toolbarButtonIcon"]}; }}
-.omnibox {{ flex: 1; height: 32px; max-width: 930px; background: {c["omniboxBackground"]}; border: 1px solid #C9E0D2; border-radius: 16px; display: flex; align-items: center; padding: 0 12px; gap: 10px; }}
+.omnibox {{ flex: 1; height: 32px; max-width: 720px; background: {c["omniboxBackground"]}; border: 1px solid #C9E0D2; border-radius: 16px; display: flex; align-items: center; padding: 0 12px; gap: 10px; }}
 .site-icon {{ width: 16px; height: 16px; border-radius: 50%; background: {c["ntpBackground"]}; }}
-.omnibox-text {{ flex: 1; font-size: 14px; color: {c["tabBackgroundText"]}; }}
-.ai-badge {{ font-size: 11px; color: {c["ntpLink"]}; background: rgba(230,242,221,0.7); padding: 2px 8px; border-radius: 10px; }}
-.toolbar-icons {{ display: flex; align-items: center; gap: 12px; margin-left: 14px; }}
+.omnibox-text {{ flex: 1; font-size: 14px; color: {c["tabBackgroundText"]}; min-width: 0; overflow: hidden; text-overflow: clip; white-space: nowrap; }}
+.ai-badge {{ font-size: 11px; color: {c["ntpLink"]}; background: rgba(230,242,221,0.7); padding: 2px 8px; border-radius: 10px; flex-shrink: 0; }}
+.toolbar-icons {{ display: flex; align-items: center; gap: 12px; margin-left: 14px; flex-shrink: 0; }}
 .toolbar-icon {{ width: 14px; height: 14px; border-radius: 50%; background: {c["ntpBackground"]}; }}
 .bookmark-bar {{ height: 32px; background: {c["toolbar"]}; display: flex; align-items: center; padding: 0 14px; gap: 28px; font-size: 12px; color: {c["bookmarkText"]}; }}
-.main {{ position: relative; height: calc(800px - 4px - 48px - 44px - 32px); display: flex; flex-direction: column; align-items: center; padding-top: 84px; }}
+.main {{ position: relative; height: calc(800px - 4px - 48px - 44px - 32px); display: flex; flex-direction: column; align-items: center; padding-top: 64px; }}
 .greeting {{ font-size: 26px; font-weight: 600; color: {c["ntpText"]}; margin-bottom: 6px; }}
-.date {{ font-size: 14px; color: {c["ntpLink"]}; margin-bottom: 34px; }}
-.shortcuts-grid {{ display: flex; flex-wrap: wrap; gap: 40px 48px; width: 560px; justify-content: center; }}
+.date {{ font-size: 14px; color: {c["ntpLink"]}; margin-bottom: 24px; }}
+.shortcuts-grid {{ display: flex; flex-wrap: wrap; gap: 32px 40px; width: 520px; justify-content: center; }}
 .shortcut {{ display: flex; flex-direction: column; align-items: center; gap: 14px; width: 96px; }}
 .tile {{ width: 64px; height: 64px; border-radius: 16px; background: {c["ntpBackground"]}; border: 1px solid {c["ntpLink"]}; display: flex; align-items: center; justify-content: center; }}
 .tile-label {{ font-size: 13px; color: {c["ntpText"]}; }}
