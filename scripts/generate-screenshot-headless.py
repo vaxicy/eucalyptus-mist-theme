@@ -204,13 +204,14 @@ html, body {{
 }}
 .top-links {{
   position: absolute;
-  top: 112px;
+  top: 60px;
   right: 18px;
+  height: 24px;
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
   font-size: 13px;
-  color: {c["ntpText"]};
+  color: {c["ntpBackground"]};
 }}
 .menu-grid {{
   width: 16px;

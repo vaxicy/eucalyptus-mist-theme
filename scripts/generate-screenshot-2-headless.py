@@ -105,7 +105,7 @@ html, body {{
 .ring {{ width: 28px; height: 28px; border-radius: 50%; border: 3px solid {c["ntpLink"]}; }}
 .docs {{ width: 24px; height: 28px; background: {c["ntpLink"]}; border-radius: 3px; }}
 .maps-pin {{ width: 0; height: 0; border-left: 12px solid transparent; border-right: 12px solid transparent; border-top: 22px solid {c["ntpLink"]}; }}
-.top-links {{ position: absolute; top: 112px; right: 18px; display: flex; align-items: center; gap: 24px; font-size: 13px; color: {c["ntpText"]}; }}
+.top-links {{ position: absolute; top: 60px; right: 18px; height: 24px; display: flex; align-items: center; gap: 20px; font-size: 13px; color: {c["ntpBackground"]}; }}
 .menu-grid {{ width: 16px; height: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }}
 .menu-grid span {{ background: {c["ntpText"]}; border-radius: 1px; }}
 .avatar {{ width: 22px; height: 22px; border-radius: 50%; background: {c["ntpLink"]}; }}
