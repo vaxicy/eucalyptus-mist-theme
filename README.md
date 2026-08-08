@@ -8,6 +8,26 @@
   A calm minimalist Chrome theme inspired by a eucalyptus forest in soft morning mist. Peaceful sage greens, a clean matte finish, and a distraction-free premium aesthetic.
 </p>
 
+<p align="center">
+  <a href="https://chromewebstore.google.com/">
+    <img src="https://img.shields.io/badge/Chrome%20Web%20Store-Eucalyptus%20Mist-659287?logo=googlechrome&logoColor=white" alt="Available on Chrome Web Store">
+  </a>
+  <img src="https://img.shields.io/badge/license-Non--Commercial-9aa0a6" alt="Non-Commercial License">
+  <img src="https://img.shields.io/badge/version-1.0.1-9aa0a6" alt="Version 1.0.1">
+</p>
+
+<p align="center">
+  <img src="store-assets/promo/1400x560.png" width="700" alt="Eucalyptus Mist Theme promo">
+</p>
+
+---
+
+## Preview
+
+<p align="center">
+  <img src="store-assets/screenshots/en/screenshot-1-browser.png" width="640" alt="Eucalyptus Mist Theme browser screenshot">
+</p>
+
 ---
 
 ## English

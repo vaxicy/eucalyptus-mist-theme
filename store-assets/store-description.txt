@@ -1,17 +1,16 @@
 Eucalyptus Mist Theme
 
-A calm minimalist Chrome theme inspired by a eucalyptus forest in soft morning mist. Peaceful sage greens, a clean matte finish, and a distraction-free premium aesthetic.
+A calm, minimalist Chrome theme inspired by a eucalyptus forest wrapped in soft morning mist. Peaceful sage greens, a clean matte finish, and a distraction-free premium aesthetic turn your browser into a quiet natural retreat.
 
-Designed for focus and productivity. Eucalyptus Mist wraps your browser in deep and soft eucalyptus greens with a gentle misty pastel background, evoking fresh morning air and quiet nature retreat.
+Eucalyptus Mist wraps your tabs and toolbar in deep, soft eucalyptus greens with a gentle misty pastel background that evokes fresh morning air and a slow, mindful start to the day. Every surface is calm, balanced, and easy on the eyes.
 
-No wallpaper. No gradients. No patterns. Just clean browser UI with readable text, balanced contrast, and comfortable pastel colors.
+No wallpaper. No gradients. No patterns. Just a clean browser UI with readable text, comfortable contrast, and soothing pastel tones that help you stay focused through long working sessions.
 
 Color palette:
-- Toolbar: #659287
-- Frame: #659287
+- Toolbar & Frame: #659287
 - Active Tab: #88BDA4
 - Accent: #B1D3B9
 - Background: #E6F2DD
 - Text: #3F5249
 
-A refined botanical workspace inside your browser.
+Designed for nature lovers, minimalists, and anyone who wants a refined, botanical workspace that feels as peaceful as a walk through the trees.
