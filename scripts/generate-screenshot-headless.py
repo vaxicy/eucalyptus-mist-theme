@@ -180,18 +180,6 @@ html, body {{
   padding: 2px 8px;
   border-radius: 10px;
 }}
-.toolbar-icons {{
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-left: 14px;
-}}
-.toolbar-icon {{
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: {c["ntpBackground"]};
-}}
 .bookmark-bar {{
   height: 32px;
   background: {c["toolbar"]};
@@ -203,15 +191,12 @@ html, body {{
   color: {c["bookmarkText"]};
 }}
 .top-links {{
-  position: absolute;
-  top: 60px;
-  right: 18px;
-  height: 24px;
   display: flex;
   align-items: center;
   gap: 20px;
+  margin-left: 14px;
   font-size: 13px;
-  color: {c["ntpBackground"]};
+  color: {c["tabBackgroundText"]};
 }}
 .menu-grid {{
   width: 16px;
@@ -221,7 +206,7 @@ html, body {{
   gap: 2px;
 }}
 .menu-grid span {{
-  background: {c["ntpText"]};
+  background: {c["tabBackgroundText"]};
   border-radius: 1px;
 }}
 .avatar {{
@@ -405,20 +390,15 @@ html, body {{
       <div class="omnibox-text">Search Google or type a URL</div>
       <div class="ai-badge">AI Mode</div>
     </div>
-    <div class="toolbar-icons">
-      <div class="toolbar-icon"></div>
-      <div class="toolbar-icon"></div>
-      <div class="toolbar-icon"></div>
+    <div class="top-links">
+      <span>Gmail</span>
+      <span>Images</span>
+      <div class="menu-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="avatar"></div>
     </div>
   </div>
   <div class="bookmark-bar">
     <span>Apps</span><span>AI</span><span>UI</span><span>Tools</span><span>Models</span><span>Nav</span><span>G</span><span>Dev</span><span>Temp</span><span>API</span>
-  </div>
-  <div class="top-links">
-    <span>Gmail</span>
-    <span>Images</span>
-    <div class="menu-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-    <div class="avatar"></div>
   </div>
   <div class="main">
     <div class="logo">
